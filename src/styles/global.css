@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sps-blue: #1e5a9e;
+  --color-sps-green: #2ecc71;
+  --color-sps-dark: #2d2d2d;
+  --color-sps-grey: #4a4a4a;
+}
